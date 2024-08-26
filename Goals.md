@@ -1,6 +1,8 @@
 Beginner:
 > Console writing
+
 > Arrays
+
 > Loops
 
 Advanced:
