@@ -7,7 +7,9 @@ Beginner:
 
 Advanced:
 > Casting vs Parsing
+
 > Data types
+
 > -> 
 
 _"Professional"_:
